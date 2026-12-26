@@ -1,0 +1,21 @@
+# MIT + NO CLAUDE (MITNC-1.0) position: Anthropic / Claude crawlers are not welcome.
+# Note: robots.txt does not govern pages hosted on github.com itself; this file
+# expresses the author's position and applies to any self-hosted mirror.
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: *
+Allow: /
