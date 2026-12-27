@@ -19,14 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Additional notice (see README.md): the author additionally states a
-MIT + NO CLAUDE (MITNC-1.0) position — no authorization is granted to
-Anthropic, PBC, its affiliates, or Anthropic-operated systems (including
-Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot
-and anthropic-ai) to crawl, scrape, index, train on, fine-tune, distill,
-evaluate or benchmark the contents of this repository. Text and data mining
-rights are expressly reserved as an opt-out. This notice expresses the
-author's position alongside the standard MIT grant above for all other users.
